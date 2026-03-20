@@ -1,0 +1,16 @@
+button {
+    width: 100px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: #3f8593;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.checkout{
+    display: none;
+    margin-top: 5%;
+    font-weight: bold;
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <!-- Sign In Section -->
+    <div class="login" style="display: none">
+      <h2>Sign In</h2>
+      <input id="l_name" type="text" placeholder="Username" />
+      <input id="l_pass" type="password" placeholder="Password" />
+      <!-- Changed ID -->
+      <button class="signin_btn">SignIn</button>
+      <button id="signup_toggle">Signup</button>
+    </div>
+
+    <!-- Sign Up Section -->
+    <div class="signup" >
+      <h2>Sign Up</h2>
+      <input id="s_name" type="text" placeholder="Username" />
+      <input id="s_pass" type="password" placeholder="Password" />
+      <!-- Changed ID -->
+      <button class="register">Register</button>
+      <button id="signin_toggle">SignIn</button>
+    </div>
+
+    <script src="login.js"></script>
+  </body>
+</html>
